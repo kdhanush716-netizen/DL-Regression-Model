@@ -6,8 +6,9 @@ To develop a neural network regression model for the given dataset.
 ## THEORY
 Regression problems involve predicting a continuous output variable based on input features. Traditional linear regression models often struggle with complex patterns in data. Neural networks, specifically feedforward neural networks, can capture these complex relationships by using multiple layers of neurons and activation functions. In this experiment, a neural network model is introduced with a single linear layer that learns the parameters weight and bias using gradient descent.
 
-## Neural Network Model
-<img width="910" height="962" alt="720944848-56fad722-8ca8-4bc6-9c10-f3082900f108" src="https://github.com/user-attachments/assets/11e8c392-49ef-4227-94bc-867a7bcd934b" />
+## Neural Network Model:
+<img width="577" height="706" alt="731907921-66fa6486-d7b8-4b76-b262-1b71d3e1564e" src="https://github.com/user-attachments/assets/6086935c-f7e9-4364-8695-2e3c656fe0d7" />
+
 
 
 ## DESIGN STEPS
@@ -161,7 +162,7 @@ print(f"\nPrediction for x = 120: {y_new_pred:.8f}")
 <img width="665" height="533" alt="Screenshot 2026-12-01 160623" src="https://github.com/user-attachments/assets/72e28e01-27c0-41cc-ab6a-0e61ee046ac1" />
 <img width="679" height="533" alt="Screenshot 2026-12-01 160637" src="https://github.com/user-attachments/assets/ee48431d-494f-42d6-af5f-388a79593401" />
 <img width="667" height="531" alt="Screenshot 2026-12-01 160648" src="https://github.com/user-attachments/assets/98ceb585-44e0-4707-ba8f-9eedd2af9f55" />
-<img width="632" height="122" alt="Screenshot 2026-12-01 160658" src="https://github.com/user-attachments/assets/c56aa50b-d939-4836-b84d-1c262f6b4183" />
+
 
 ### New Sample Data Prediction
 <img width="533" height="135" alt="image" src="https://github.com/user-attachments/assets/f216a5c8-2fa9-471a-a864-3808e77885dd" />
