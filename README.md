@@ -164,7 +164,7 @@ print(f"\nPrediction for x = 120: {y_new_pred:.8f}")
 <img width="632" height="122" alt="Screenshot 2026-12-01 160658" src="https://github.com/user-attachments/assets/c56aa50b-d939-4836-b84d-1c262f6b4183" />
 
 ### New Sample Data Prediction
-Include your sample input and output here
+<img width="533" height="135" alt="image" src="https://github.com/user-attachments/assets/f216a5c8-2fa9-471a-a864-3808e77885dd" />
 
 ## RESULT
 Thus, a neural network regression model was successfully developed and trained using PyTorch.
